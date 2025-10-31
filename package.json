@@ -1,0 +1,10 @@
+{
+  "name": "livechat-config",
+  "version": "0.1.0",
+  "description": "",
+  "main": "hdocbook.js",
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {},
+  "dependencies": {}
+}

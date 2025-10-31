@@ -1,0 +1,29 @@
+{
+  "docId": "livechat-config",
+  "title": "Live Chat Configuration Guide",
+  "description": "Guidance around configuring and administering the Live Chat application",
+  "publicSource": "https://github.com/Hornbill-Docs/livechat-config",
+  "productFamily": "com.hornbill.livechat",
+  "version": "0.1.0",
+  "audience": [
+    "public"
+  ],
+  "languages": [
+    "en"
+  ],
+  "navigation": {
+    "items": [
+      {
+        "text": "Introduction",
+        "expand": true,
+        "items": [
+          {
+            "text": "Welcome",
+            "link": "livechat-config/index"
+          }
+        ]
+      }
+    ]
+  },
+  "tags": []
+}
