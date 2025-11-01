@@ -1,23 +1,23 @@
 ---
 layout: article-toc
 ---
-#Introduction
+# Introduction
 
 In Hornbill Live Chat an Organisation is used to send all members a notification when a new chat sessions is started.
 
 
-#Configuration
+# Configuration
 
 Open Hornbill Administration
 
-Click on the Hornbill Live Chat Tile
+* Click on the Hornbill Live Chat Tile
 
-Click on Configuration
+* Click on Configuration
 
 From here you can select a Notification Team the drop-down shows you all Organisations within the Hornbill System, if you do not already have one with the correct members then take a look Here.
 
 
-#Notifications
+# Notifications
 Live chat provides a number of ways to notify agents when a new chat session has been started by a customer or user, you can also get notifications when new messages have been recieved to a chat you have accepted
 
 *Chat Session List - The chat session list is automatically updated when a new chat session is started or a new message is posted showing you the latest information on all chats taking place in real-time
@@ -28,7 +28,7 @@ Live chat provides a number of ways to notify agents when a new chat session has
 
 *Desktop notification - You can also receive desktop notifications for new chats and new messages, these will be displayed when hornbill user app is not open or in focus. You can enable the desktop notification on the My Personal Settings page under Notifications tab under the Live Chat heading.
 
-#Translations
+# Translations
 
 The following translations keys are used to generate the Notification content:
 
