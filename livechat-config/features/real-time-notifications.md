@@ -14,7 +14,7 @@ Open Hornbill Administration
 
 * Click on Configuration
 
-From here you can select a Notification Team the drop-down shows you all Organisations within the Hornbill System, if you do not already have one with the correct members then take a look Here.
+From here you can select a Notification Team the drop-down shows you all Organizations within the Hornbill System, if you do not already have one with the correct members then take a look Here.
 
 
 # Notifications
@@ -37,3 +37,5 @@ The following translations keys are used to generate the Notification content:
 *guest.com.hornbill.livechat.portals.portal.session.notification.new.title - New Chat Session %1 has been started
 
 Note: the %1 is both translations is important and used to allow the system to inject the markup to make the name or chat session id clickable.
+
+![Translations(/_books/livechat-config/images/lc_notification_strings.png)
