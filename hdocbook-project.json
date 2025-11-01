@@ -1,17 +1,18 @@
 {
-  "docId": "livechat-config",
-  "pdfGeneration": {
-    "enable": true,
-    "exclude_paths": []
-  },
-  "validation": {
-    "exclude_links": [],
- "exclude_spellcheck": [
-    {
-      "document_path": "livechat-config/administration/managing-chat-desk.md",
-      "words": [
-        "colour"      ]
+    "docId": "livechat-config",
+    "pdfGeneration": {
+        "enable": true,
+        "exclude_paths": []
+    },
+    "validation": {
+        "exclude_links": [],
+        "exclude_spellcheck": [
+            {
+                "document_path": "livechat-config/administration/managing-chat-desk.md",
+                "words": [
+                    "colour"
+                ]
+            }
+        ]
     }
-  ]
-  }
 }
