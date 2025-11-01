@@ -6,5 +6,12 @@
   },
   "validation": {
     "exclude_links": []
+ "exclude_spellcheck": [
+    {
+      "document_path": "/features/self-service.md",
+      "words": [
+        "colour"      ]
+    }
+  ]
   }
 }
