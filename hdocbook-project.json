@@ -5,7 +5,7 @@
     "exclude_paths": []
   },
   "validation": {
-    "exclude_links": []
+    "exclude_links": [],
  "exclude_spellcheck": [
     {
       "document_path": "/livechat-config/features/self-service.md",
