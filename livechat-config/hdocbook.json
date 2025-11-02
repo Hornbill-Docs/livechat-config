@@ -4,7 +4,7 @@
   "description": "Guidance around configuring and administering the Live Chat application",
   "publicSource": "https://github.com/Hornbill-Docs/livechat-config",
   "productFamily": "com.hornbill.livechat",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "audience": [
     "public"
   ],
@@ -20,6 +20,20 @@
           {
             "text": "Welcome",
             "link": "livechat-config/index"
+          }
+        ]
+      },
+      {
+        "text": "Live Chat Setup",
+        "expand":false,
+        "items": [
+          {
+            "text": "Users",
+            "link": "/livechat-config/users"
+          },
+          {
+            "text": "Roles",
+            "link": "/livechat-config/roles"
           }
         ]
       },
@@ -45,17 +59,13 @@
           }
         ]
       },
-      {
+            {
         "text": "Administration",
         "expand": false,
         "items": [
           {
             "text": "Managing Chat Desk",
             "link": "/livechat-config/administration/managing-chat-desk"
-          },
-          {
-            "text": "Roles",
-            "link": "/livechat-config/administration/roles"
           }
         ]
       }
