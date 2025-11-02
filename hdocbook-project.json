@@ -8,7 +8,7 @@
         "exclude_links": [],
         "exclude_spellcheck": [
             {
-                "document_path": "livechat-config/administration/managing-chat-desk",
+                "document_path": "livechat-config/settings",
                 "words": [
                     "colour",
                     "Colour"

@@ -16,9 +16,6 @@ In Hornbill, Live Chat is available in both the Service and Customer portals, an
 |Maximum Active Channels|Maximum number of pending and active sessions, once this number is reached new sessions will be prevented and the customers will be shown a busy message|5|
 |Operation Calendar|Service Level Calendar used to provide working hours for when Self Service Chat is available||
 
-![Live Chat Configuration Popup/_books/livechat-config/images/lc_administration.png)
-
-
 ## Customization 
 
 |Setting Name|Description|Default|
@@ -31,4 +28,3 @@ In Hornbill, Live Chat is available in both the Service and Customer portals, an
 |Confirmation button|The confirm button text|	Continue to Chat|
 |Close button|The close button text|Close|
 
-![Live Chat Customization Popup/_books/livechat-config/images/lc_administration2.png)
