@@ -4,7 +4,7 @@
   "description": "Guidance around configuring and administering the Live Chat application",
   "publicSource": "https://github.com/Hornbill-Docs/livechat-config",
   "productFamily": "com.hornbill.livechat",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "audience": [
     "public"
   ],
@@ -20,6 +20,42 @@
           {
             "text": "Welcome",
             "link": "livechat-config/index"
+          }
+        ]
+      },
+      {
+        "text": "Features",
+        "expand": false,
+        "items": [
+          {
+            "text": "Managing Chat Sessions",
+            "link": "/livechat-config/features/live-chat-sessions"
+          },
+          {
+            "text": "Real Time Notifications",
+            "link": "/livechat-config/features/real-time-notifictions"
+          },
+          {
+            "text": "Engage in a Chat Session",
+            "link": "/livechat-config/features/live-chat-session"
+          },
+          {
+            "text": "Self Service",
+            "link": "/livechat-config/features/self-service"
+          }
+        ]
+      },
+      {
+        "text": "Administration",
+        "expand": false,
+        "items": [
+          {
+            "text": "Managing Chat Desk",
+            "link": "/livechat-config/administration/managing-chat-desk"
+          },
+          {
+            "text": "Roles",
+            "link": "/livechat-config/administration/roles"
           }
         ]
       }
