@@ -5,7 +5,7 @@ layout: article-toc
 # Introduction
 In Hornbill, Live Chat is available in both the Service and Customer portals, an optional popup can be displayed giving quicker access to a chat agent.
 
-## Configuration 
+##  Application Settings  
 
 
 This document details the configuration keys used across the application for managing notifications, self-service chat functionality, and user interface preferences.
@@ -49,4 +49,30 @@ These settings control the appearance and behavior of the SelfService chat inter
 | `guest.app.setting.selfservice.popup.showChatConfirmation` | Controls whether the end-user sees a confirmation message (e.g., a modal) before the chat session is fully initialized and starts transferring data. | Boolean (True/False) | | 
 | `guest.app.setting.selfservice.popupConfig` | A JSON-encoded object containing CSS style properties used to customize the visual appearance of the SelfService chat pop-up window (e.g., colors, borders, and radii). | JSON String/Object | `{"border-top-left-radius":32,"border-top-right-radius":32,"background-color":"#ffffff","border-color":"#47536d","border-width":2,"border-bottom":"0"}` | 
 | `guest.app.setting.selfservice.showSSPopup` | The master toggle to enable or disable the display of the initial SelfService pop-up window that invites the guest to chat. | Boolean (True/False) | |
+
+## Configuration and Customisation 
+
+
+## Configuration 
+
+|Setting Name|Description|Default|
+|-|-|-|
+|Enabled|Enable / Disable Chat functionality in the Self Service Portal|False|
+|Busy|Manually enable the Busy Message preventing any new sessions|False|
+|Show Self Service Popup|Enable the Self Service Popup|True|
+|Notification Team|Team used to send New Chat Session Notifications||
+|Maximum Active Channels|Maximum number of pending and active sessions, once this number is reached new sessions will be prevented and the customers will be shown a busy message|5|
+|Operation Calendar|Service Level Calendar used to provide working hours for when Self Service Chat is available||
+
+## Customization 
+
+|Setting Name|Description|Default|
+|-|-|-|
+|Border Radius| Top left and right border radius in pixels for the popup| 0|
+|Background Colour|Background Colour for the Popup|Blue|
+|Icon & Header Colour|Colour of Chat Icon and header text|White|
+|Show confirmation message on the popup before initiating chat|Show a "configurable" message after the user clicks on the icon, to confirm they want to start a chat session|false|
+|Confirmation Question|The confirmation message if the above option is ticked, this message supports wiki markup|Have you taken a look at our FAQ's, as you may be able to find the answer to your question here|
+|Confirmation button|The confirm button text|	Continue to Chat|
+|Close button|The close button text|Close|
 
