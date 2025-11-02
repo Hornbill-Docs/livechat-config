@@ -2,7 +2,7 @@
 layout: article-toc
 ---
 
-# Introduction
+# Live Chat overview
 
 Live Chat provides a powerful realtime communications tool allowing you to successfully engage with your end users in a more personal way then the usual communication methods of Email or Raising a Request in Self Service
 

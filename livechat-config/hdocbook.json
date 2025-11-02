@@ -14,14 +14,8 @@
   "navigation": {
     "items": [
       {
-        "text": "Introduction",
-        "expand": true,
-        "items": [
-          {
-            "text": "Welcome",
-            "link": "livechat-config/index"
-          }
-        ]
+        "text": "Overview",
+        "link": "livechat-config/index"
       },
       {
         "text": "Live Chat Setup",
