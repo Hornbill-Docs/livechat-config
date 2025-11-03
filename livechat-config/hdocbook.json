@@ -4,7 +4,7 @@
   "description": "Guidance around configuring and administering the Live Chat application",
   "publicSource": "https://github.com/Hornbill-Docs/livechat-config",
   "productFamily": "com.hornbill.livechat",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "audience": [
     "public"
   ],
@@ -19,7 +19,7 @@
       },
       {
         "text": "Live Chat Setup",
-        "expand":true,
+        "expand": true,
         "items": [
           {
             "text": "Users",
@@ -34,7 +34,7 @@
       {
         "text": "Advanced Tools and Settings",
         "expand": true,
-        "items":[
+        "items": [
           {
             "text": "Application Settings",
             "link": "/livechat-config/settings"
@@ -43,14 +43,14 @@
       },
       {
         "text": "Live Chat Settings",
-        "expand":true,
+        "expand": true,
         "items": [
           {
             "text": "Configuration",
             "link": "/livechat-config/configuration"
           }
         ]
-      },  
+      },
       {
         "text": "Features",
         "expand": false,

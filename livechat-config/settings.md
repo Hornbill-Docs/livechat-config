@@ -29,6 +29,7 @@ These settings manage the overall operational status and capacity limits of the 
 | `app.setting.selfservice.busy` | Temporarily enables or disables the SelfService chat functionality. When disabled, an "unavailable" or busy message is typically displayed to end-users. | Boolean (True/False) | | 
 | `app.setting.selfservice.enabled` | The master switch to globally activate or deactivate the SelfService chat feature. | Boolean (True/False) | | 
 | `app.setting.selfservice.maxChannels` | Defines the total number of pending or active chat sessions the system will handle before displaying a 'busy' message to subsequent visitors. | Integer | `5` | 
+| `guest.app.setting.selfservice.inactivity.timeout` | Time in minutes before an un accepted session is auto closed, 0 = timeout disabled. | Integer | `0` | 
 | `app.setting.selfservice.operationalCalendar` | References a service level calendar used to determine the official working hours of the chat service. | String | `247` | 
 
 ## 3. Application View and Internal State (`app.view.*`)
