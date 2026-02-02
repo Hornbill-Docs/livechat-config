@@ -5,7 +5,7 @@ layout: article-toc
 # Introduction
 Live Chat sessions are visible from clicking the Live Chat icon in he left hand application menu.
 
-![Live Chat Session View/_books/livechat-config/images/lc_sessions.png)
+![Live Chat Session View](/_books/livechat-config/images/lc_sessions.png)
 
 ## Filtering
 
