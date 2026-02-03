@@ -19,4 +19,4 @@ Self Service Popup can be disabled in the Administration Section, the popup will
 
 From an active chat session you can click the expand icon to show the chat session in a full screen view.
 
-![Expand Chat/_books/livechat-config/images/lc_expand_chatsession.png)
+![Expand Chat](/_books/livechat-config/images/lc_expand_chatsession.png)
