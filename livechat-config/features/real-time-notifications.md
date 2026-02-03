@@ -38,4 +38,4 @@ The following translations keys are used to generate the Notification content:
 
 Note: the %1 is both translations is important and used to allow the system to inject the markup to make the name or chat session id clickable.
 
-![Translations(/_books/livechat-config/images/lc_notification_strings.png)
+![Translations](/_books/livechat-config/images/lc_notification_strings.png)
