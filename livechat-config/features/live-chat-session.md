@@ -26,12 +26,12 @@ When the browser is closed on an active chat session a post is made using the fo
 
 Note: the %1 in both translations is important and used to allow the system to inject the markup to make the name or chat session id clickable.
 
-![Live Chat Translation Strings /_books/livechat-config/images/lc_notification_strings2.png)
+![Live Chat Translation Strings](/_books/livechat-config/images/lc_notification_strings2.png)
 
 ## Attachments
 File attachments that meet the Platform Security Restrictions on Size and Extension can be added to a message and appear to both the Agent and the End User.
 
-![Live Chat File Attachments View/_books/livechat-config/images/lc_file_attachments.png)
+![Live Chat File Attachments View](/_books/livechat-config/images/lc_file_attachments.png)
 
 ## Integration
 The following content can be embedded in a Chat Session:
