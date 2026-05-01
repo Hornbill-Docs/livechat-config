@@ -8,6 +8,10 @@ When you select Queues Configuration option, you will see a list of all the queu
 
 A queue named "default" is created automatically when Live Chat is installed. It serves as a fallback option for incoming chats when no other queues have been configured. For operational purposes, the name of this queue cannot be changed, but you can edit its title which will be visible to users.
 
+:::info
+If you have two queues set up but one of them is closed due to the [working time](/esp-config/customize/working-time-calendars), the system will automatically route incoming chats to the open queue.
+:::
+
 ## Adding a new queue
 
 An option to add a new queue is also available. To add a new queue, click on the "Add Queue" button and fill in the required information.
