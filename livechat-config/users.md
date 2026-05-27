@@ -7,7 +7,7 @@ In the Live Chat Setup, use the list of users in the main pane to manage who is 
 ## Assigning users
 Provided there are available subscriptions, click the **Assign User** button to allocate a subscription to a user.
 
-Adding a user to the list reserves a subscription for that user.  Live Chat [roles](/livechat-config/roles) must be allocated to the users accounts before they can access the Live Chat app.
+Adding a user to the list reserves a subscription for that user.  Live Chat [roles](/livechat-config/roles) must be allocated to the users' accounts before they can access the Live Chat app.
 
 ## Removing users
 To remove a user from the list, select the check box next to the User ID and then click the **Remove User** button (the bin icon).

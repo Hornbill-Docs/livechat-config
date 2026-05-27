@@ -4,7 +4,7 @@
   "description": "Guidance around configuring and administering the Live Chat application",
   "publicSource": "https://github.com/Hornbill-Docs/livechat-config",
   "productFamily": "com.hornbill.livechat",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "audience": [
     "public"
   ],

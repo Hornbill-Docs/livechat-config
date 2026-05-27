@@ -46,7 +46,7 @@ When a user is subscribed to more than one queue, they will be prompted to selec
 The message shown to customers can be changed using the UI Translations feature.
 :::
 
-Subscriptions can be applied individual users, contacts, or a groups that contain multiple users.  The following subscription options are available:
+Subscriptions can be applied to individual users, contacts, or groups that contain multiple users.  The following subscription options are available:
 
 - Company
 - Department
