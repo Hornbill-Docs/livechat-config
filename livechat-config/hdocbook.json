@@ -54,29 +54,6 @@
             "link": "/livechat-config/manage-queues"
           }
         ]
-      },
-      {
-        "text": "Features",
-        "expand": false,
-        "draft": true,
-        "items": [
-          {
-            "text": "Managing Chat Sessions",
-            "link": "/livechat-config/features/live-chat-sessions"
-          },
-          {
-            "text": "Real Time Notifications",
-            "link": "/livechat-config/features/real-time-notifications"
-          },
-          {
-            "text": "Engage in a Chat Session",
-            "link": "/livechat-config/features/live-chat-session"
-          },
-          {
-            "text": "Self Service",
-            "link": "/livechat-config/features/self-service"
-          }
-        ]
       }
     ]
   },

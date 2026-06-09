@@ -15,5 +15,32 @@
                 ]
             }
         ]
-    }
+    },
+     "redirects": [
+     {
+        "url": "/livechat-config/features/live-chat-sessions",
+        "location": "/livechat-user-guide/chat-sessions", 
+        "code": 301,
+        "skip_location_validation": true 
+     },
+     {
+        "url": "/livechat-config/features/live-chat-session",
+        "location": "livechat-user-guide/chat-session",
+        "code": 301,
+        "skip_location_validation": true
+     },
+     {
+        "url": "/livechat-config/features/self-service",
+        "location": "/livechat-user-guide/live-chat",
+        "code": 301,
+        "skip_location_validation": true
+     },
+     {
+        "url": "/livechat-config/features/real-time-notifications",
+        "location": "/livechat-user-guide/chat-sessions",
+        "code": 301,
+        "skip_location_validation": true
+     }
+
+   ]
 }
